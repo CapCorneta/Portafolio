@@ -3,186 +3,372 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diego Espinoza — Programador &amp; Game Designer (Unity / C#)</title>
+  <title>Diego Espinoza — Programador de Videojuegos &amp; Game Designer</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-row">
-      <a href="#" class="brand">Diego Espinoza</a>
-      <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#proyectos">Proyectos</a>
-        <a href="#xr">VR &amp; AR</a>
-        <a href="#clases">Clases Unity/C#</a>
-        <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a>
+      <a href="#inicio" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Diego Espinoza</span>
+        <span class="brand-tag">DEV // DESIGN</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación rápida">
+        <a href="#inicio" data-nav="inicio">Inicio</a>
+        <a href="#destacados" data-nav="destacados">Proyectos</a>
+        <a href="#sistemas" data-nav="sistemas">Sistemas &amp; Mecánicas</a>
+        <a href="#xr" data-nav="xr">VR &amp; AR</a>
+        <a href="#clases" data-nav="clases">Clases Unity/C#</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <!-- HERO / IDENTIDAD -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="pulse" aria-hidden="true"></span>
+            Disponible para proyectos, asesorías y clases 1 a 1
+          </div>
+          <h1>
+            Programación de sistemas, <span class="gradient-text">game feel</span> y diseño mecánico.
+          </h1>
+          <p class="hero-copy">
+            Soy <strong>Diego Espinoza</strong>, programador y game designer especializado en <strong>Unity y C#</strong>.
+            Construyo arquitectura jugable desde el prototipo hasta el <em>vertical slice</em>: combate en tiempo real y por turnos,
+            experiencias VR/AR y herramientas para producción.
+          </p>
+
+          <div class="stack-row" aria-label="Tecnologías principales">
+            <span>Unity</span>
+            <span>C#</span>
+            <span>Arquitectura de Combate</span>
+            <span>New Input System</span>
+            <span>VR / AR</span>
+            <span>Prototipado Rápido</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#destacados" class="btn btn-primary">Explorar portafolio</a>
+            <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Perfil en itch.io ↗
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Resumen de enfoque">
+          <div class="profile-card-head">
+            <span class="mono-label">PERFIL TÉCNICO</span>
+            <span class="mono-label">CL / REMOTO</span>
+          </div>
+          <ul class="profile-list">
+            <li>
+              <strong>Proyecto principal actual</strong>
+              <span><em>Lautaro: El primer grito</em> — Programación central, integración de audio y flujo de juego.</span>
+            </li>
+            <li>
+              <strong>Arquitectura de sistemas</strong>
+              <span><em>Nadir</em> — Prototipo inédito de RPG por turnos con gestión de estados e iniciativa.</span>
+            </li>
+            <li>
+              <strong>Docencia &amp; Mentorías</strong>
+              <span>Clases personalizadas de C# y Unity orientadas a código limpio y sistemas reales.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+
+      <!-- Barra de salto rápido -->
       <div class="container">
-        <p class="eyebrow">Programador de Videojuegos &amp; Game Designer · Unity / C#</p>
-        <h1>Sistemas jugables, combate, diseño mecánico y experiencias inmersivas.</h1>
-        <p class="hero-copy">
-          Desarrollo arquitectura de gameplay, prototipos y verticales en Unity y C#. Actualmente avanzo en
-          <strong>Lautaro: El primer grito</strong>, documento sistemas como el RPG por turnos inédito
-          <strong>Nadir</strong> y dicto clases particulares de Unity y C#.
-        </p>
-        <div class="hero-actions">
-          <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
-          <a href="#clases" class="btn btn-secondary">Clases de Unity / C#</a>
+        <div class="quick-jump" role="navigation" aria-label="Saltar a sección">
+          <span class="quick-jump-label">Ir rápido a:</span>
+          <a href="#destacados">01. Proyecto Actual &amp; RPG</a>
+          <a href="#sistemas">02. Acción, Metroidvania &amp; Puzle</a>
+          <a href="#xr">03. Experiencias VR / AR</a>
+          <a href="#clases">04. Clases Particulares</a>
         </div>
       </div>
     </section>
 
-    <section id="proyectos" class="section">
+    <!-- 01. DESTACADOS -->
+    <section id="destacados" class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Proyectos Destacados</h2>
-          <p>Enfoque en arquitectura de sistemas, mecánicas jugables y ritmo.</p>
+          <span class="section-kicker">01 // NÚCLEO DE PORTAFOLIO</span>
+          <h2>Proyecto Actual &amp; Arquitectura de Sistemas</h2>
+          <p>Desarrollo activo y diseño de reglas profundas con foco en escalabilidad y legibilidad.</p>
         </div>
 
-        <div class="grid">
-          <article class="card">
-            <div class="card-meta">
-              <span class="badge">En desarrollo</span>
-              <span>Unity · C#</span>
+        <div class="grid grid-2">
+          <!-- LAUTARO -->
+          <article class="card card-featured">
+            <div class="media-slot">
+              <!-- REEMPLAZA src CON TU GIF O CAPTURA EN LA CARPETA assets/ -->
+              <img src="assets/lautaro.gif" alt="Gameplay de Lautaro: El primer grito" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-placeholder">
+                <span>GIF / Captura: assets/lautaro.gif</span>
+                <small>Sube tu archivo a la carpeta assets/ para mostrarlo aquí</small>
+              </div>
+              <span class="media-badge">EN DESARROLLO</span>
             </div>
-            <h3>Lautaro: El primer grito</h3>
-            <p class="role">Programación de sistemas · Game Design</p>
-            <p>
-              Proyecto principal en curso enfocado en la consolidación de sistemas jugables centrales,
-              integración de audio, flujo de partida y construcción hacia un vertical slice.
-            </p>
-            <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">
-              Ver en itch.io →
-            </a>
+
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Unity · C# · Vertical Slice</span>
+                <span class="role-tag">Programación &amp; Game Design</span>
+              </div>
+              <h3>Lautaro: El primer grito</h3>
+              <p>
+                Proyecto principal en desarrollo. Lidero la programación de los sistemas jugables centrales,
+                integración de audio reactivo, estructura de estados de partida y pulido de interacción hacia el vertical slice.
+              </p>
+              <ul class="tech-points">
+                <li>Arquitectura modular en C# para mecánicas e interacción de mundo.</li>
+                <li>Integración técnica de audio y retroalimentación sensorial.</li>
+              </ul>
+              <div class="card-actions">
+                <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">
+                  Ver ficha en itch.io →
+                </a>
+                <!-- OPCIONAL: cambia data-video por el ID de tu video en YouTube (ej: dQw4w9WgXcQ) -->
+                <button type="button" class="btn-video" data-video="" data-title="Lautaro: El primer grito — Gameplay">
+                  ▶ Ver clip
+                </button>
+              </div>
+            </div>
           </article>
 
-          <article class="card">
-            <div class="card-meta">
-              <span class="badge badge-muted">Prototipo inédito</span>
-              <span>RPG por turnos</span>
+          <!-- NADIR -->
+          <article class="card card-featured">
+            <div class="media-slot">
+              <img src="assets/nadir.gif" alt="Combate por turnos en Nadir" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-placeholder">
+                <span>GIF / Captura: assets/nadir.gif</span>
+                <small>Ideal para mostrar un turno completo y la UI táctica</small>
+              </div>
+              <span class="media-badge badge-alt">PROTOTIPO INÉDITO</span>
             </div>
-            <h3>Nadir</h3>
-            <p class="role">Arquitectura de combate · Diseño de sistemas</p>
-            <p>
-              Prototipo de RPG por turnos centrado en flujo de combate, orden/resolución de acciones,
-              gestión de estados, balance de habilidades y claridad de interfaz táctica.
-            </p>
-            <span class="note">Muestra de sistemas / clips de combate disponibles bajo consulta</span>
-          </article>
 
-          <article class="card">
-            <div class="card-meta">
-              <span class="badge">Acción</span>
-              <span>Unity · C#</span>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>RPG por Turnos · Unity / C#</span>
+                <span class="role-tag">Arquitectura de Combate</span>
+              </div>
+              <h3>Nadir</h3>
+              <p>
+                Prototipo de RPG por turnos no publicado comercialmente, creado como sistema completo de combate táctico:
+                cola de turnos, resolución de acciones, estados alterados y claridad en la toma de decisiones.
+              </p>
+              <ul class="tech-points">
+                <li>Máquina de estados de combate, iniciativa y resolución encadenada de efectos.</li>
+                <li>Diseño de interfaz táctica para lectura inmediata de costos, rangos y estados.</li>
+              </ul>
+              <div class="card-actions">
+                <span class="note">Build técnica / demo privada disponible</span>
+                <button type="button" class="btn-video" data-video="" data-title="Nadir — Sistema de Combate por Turnos">
+                  ▶ Ver sistema
+                </button>
+              </div>
             </div>
-            <h3>Ashes of Idunn</h3>
-            <p class="role">Gameplay · Diseño de combate</p>
-            <p>
-              Combate en tiempo real, comportamiento de enemigos, respuesta de controles y diseño de
-              encuentros con énfasis en legibilidad y sensaciones de impacto.
-            </p>
-            <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">
-              Ver en itch.io →
-            </a>
-          </article>
-
-          <article class="card">
-            <div class="card-meta">
-              <span class="badge">Metroidvania</span>
-              <span>Acción / Plataformas</span>
-            </div>
-            <h3>Kleur Anima</h3>
-            <p class="role">Programación · Mecánicas y niveles</p>
-            <p>
-              Controlador ágil, progresión de habilidades, diseño de espacios interconectados y
-              mecánicas vinculadas al entorno y al color.
-            </p>
-            <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">
-              Ver en itch.io →
-            </a>
-          </article>
-
-          <article class="card">
-            <div class="card-meta">
-              <span class="badge">Puzle</span>
-              <span>Cooperativo</span>
-            </div>
-            <h3>Donny &amp; Dinna</h3>
-            <p class="role">Diseño de puzles · Sistemas</p>
-            <p>
-              Mecánicas cooperativas basadas en la coordinación entre personajes, lectura espacial y
-              resolución progresiva de desafíos.
-            </p>
-            <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">
-              Ver en itch.io →
-            </a>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="xr" class="section section-alt">
+    <!-- 02. SISTEMAS Y MECÁNICAS -->
+    <section id="sistemas" class="section section-alt">
       <div class="container">
         <div class="section-head">
+          <span class="section-kicker">02 // GÉNEROS &amp; GAME FEEL</span>
+          <h2>Acción, Metroidvania &amp; Puzle Cooperativo</h2>
+          <p>Exploración de distintos bucles jugables, respuesta de controles y diseño de niveles.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <!-- ASHES OF IDUNN -->
+          <article class="card">
+            <div class="media-slot media-compact">
+              <img src="assets/ashes-of-idunn.gif" alt="Combate en Ashes of Idunn" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-placeholder">
+                <span>GIF: assets/ashes-of-idunn.gif</span>
+              </div>
+              <span class="media-badge">ACCIÓN</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Unity · C#</span>
+                <span class="role-tag">Combate &amp; IA</span>
+              </div>
+              <h3>Ashes of Idunn</h3>
+              <p>
+                Combate en tiempo real enfocado en lectura de ataques enemigos, tiempos de respuesta,
+                retroalimentación de impacto y ritmo de encuentros.
+              </p>
+              <div class="card-actions">
+                <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">itch.io →</a>
+                <button type="button" class="btn-video" data-video="" data-title="Ashes of Idunn">▶ Video</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- KLEUR ANIMA -->
+          <article class="card">
+            <div class="media-slot media-compact">
+              <img src="assets/kleur-anima.gif" alt="Gameplay de Kleur Anima" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-placeholder">
+                <span>GIF: assets/kleur-anima.gif</span>
+              </div>
+              <span class="media-badge">METROIDVANIA</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Plataformas · Exploración</span>
+                <span class="role-tag">Mecánicas &amp; Nivel</span>
+              </div>
+              <h3>Kleur Anima</h3>
+              <p>
+                Controlador de personaje responsivo, desbloqueo progresivo de habilidades y diseño de
+                recorridos interconectados ligados al entorno y al color.
+              </p>
+              <div class="card-actions">
+                <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">itch.io →</a>
+                <button type="button" class="btn-video" data-video="" data-title="Kleur Anima">▶ Video</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- DONNY & DINNA -->
+          <article class="card">
+            <div class="media-slot media-compact">
+              <img src="assets/donny-dinna.gif" alt="Puzle cooperativo en Donny & Dinna" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-placeholder">
+                <span>GIF: assets/donny-dinna.gif</span>
+              </div>
+              <span class="media-badge">PUZLE CO-OP</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Cooperativo · Diseño</span>
+                <span class="role-tag">Sistemas de Puzle</span>
+              </div>
+              <h3>Donny &amp; Dinna</h3>
+              <p>
+                Diseño de puzles basados en cooperación e interdependencia entre dos personajes,
+                con reglas claras y curva de dificultad progresiva.
+              </p>
+              <div class="card-actions">
+                <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">itch.io →</a>
+                <button type="button" class="btn-video" data-video="" data-title="Donny & Dinna">▶ Video</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. VR Y AR -->
+    <section id="xr" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">03 // REALIDADES INMERSIVAS</span>
           <h2>Experiencias VR &amp; AR</h2>
-          <p>Interacción espacial, inmersión y adaptación al hardware.</p>
+          <p>Interacción espacial, presencia diegética y optimización para dispositivos inmersivos.</p>
         </div>
 
         <div class="grid grid-2">
           <article class="card">
-            <div class="card-meta">
-              <span class="badge">PC VR</span>
-              <span>Inmersivo</span>
+            <div class="media-slot media-compact">
+              <img src="assets/rupta.gif" alt="Experiencia VR Rupta" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-placeholder">
+                <span>GIF / Captura: assets/rupta.gif</span>
+              </div>
+              <span class="media-badge">PC VR</span>
             </div>
-            <h3>Rupta</h3>
-            <p class="role">Programación VR · Diseño de experiencia</p>
-            <p>
-              Experiencia en realidad virtual centrada en la atmósfera, presencia espacial e interacción
-              directa dentro del entorno.
-            </p>
-            <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">
-              Ver en itch.io →
-            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Realidad Virtual · Unity</span>
+                <span class="role-tag">Programación VR &amp; Atmósfera</span>
+              </div>
+              <h3>Rupta</h3>
+              <p>
+                Experiencia inmersiva en realidad virtual enfocada en la sensación de presencia,
+                interacción directa en el espacio y confort del usuario.
+              </p>
+              <div class="card-actions">
+                <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">Ver en itch.io →</a>
+                <button type="button" class="btn-video" data-video="" data-title="Rupta — PC VR">▶ Video</button>
+              </div>
+            </div>
           </article>
 
           <article class="card">
-            <div class="card-meta">
-              <span class="badge">VR &amp; AR</span>
-              <span>Prototipos inmersivos</span>
+            <div class="media-slot media-compact">
+              <img src="assets/vr-ar.gif" alt="Prototipos VR y AR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="media-placeholder">
+                <span>GIF / Captura: assets/vr-ar.gif</span>
+              </div>
+              <span class="media-badge">VR &amp; AR</span>
             </div>
-            <h3>Experiencias VR y AR</h3>
-            <p class="role">Interacción espacial · Implementación en Unity</p>
-            <p>
-              Desarrollo de interacciones en realidad virtual y experiencias de realidad aumentada
-              cuidando la respuesta del usuario y el rendimiento en escena.
-            </p>
-            <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">
-              Explorar más en itch.io →
-            </a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>Interacción Espacial · Móvil &amp; Visor</span>
+                <span class="role-tag">Implementación XR</span>
+              </div>
+              <h3>Experiencias VR y AR</h3>
+              <p>
+                Desarrollo de prototipos y experiencias en realidad virtual y realidad aumentada:
+                interacción física, anclaje espacial y control de rendimiento en tiempo real.
+              </p>
+              <div class="card-actions">
+                <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">Explorar en itch.io →</a>
+                <button type="button" class="btn-video" data-video="" data-title="Experiencias VR y AR">▶ Video</button>
+              </div>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="clases" class="section">
+    <!-- 04. CLASES PARTICULARES -->
+    <section id="clases" class="section section-alt">
       <div class="container">
-        <div class="tutoring-box">
-          <div>
-            <p class="eyebrow">Docencia y Mentorías</p>
+        <div class="tutoring-card">
+          <div class="tutoring-main">
+            <span class="section-kicker">04 // MENTORÍAS 1 A 1</span>
             <h2>Clases Particulares de Unity y C#</h2>
             <p>
-              Sesiones 1 a 1 adaptadas a tu nivel y objetivos: fundamentos de C# aplicados a juegos,
-              arquitectura de scripts en Unity, <strong>New Input System</strong>, prototipado de mecánicas
-              y acompañamiento para perfiles de programación o arte/animación que quieren llevar sus ideas a motor.
+              Acompañamiento personalizado adaptado a tu ritmo y perfil: tanto si vienes desde programación
+              y quieres estructurar sistemas sólidos, como si vienes del área de <strong>arte o animación</strong>
+              y buscas dar vida e interactividad a tus propios proyectos en Unity.
             </p>
+            <div class="syllabus-grid">
+              <div>
+                <strong>Fundamentos &amp; C#</strong>
+                <span>Variables, eventos, arquitectura limpia y comunicación entre scripts.</span>
+              </div>
+              <div>
+                <strong>Sistemas en Unity</strong>
+                <span>New Input System, físicas, UI, máquinas de estado y prototipado rápido.</span>
+              </div>
+              <div>
+                <strong>Revisión de Proyecto</strong>
+                <span>Depuración, orden de escena y desbloqueo de mecánicas específicas.</span>
+              </div>
+            </div>
           </div>
-          <div class="tutoring-cta">
-            <a href="mailto:tu-correo@ejemplo.com?subject=Clases%20particulares%20Unity%20y%20C%23" class="btn btn-primary">
-              Consultar por clases
+
+          <div class="tutoring-side">
+            <p class="side-title">¿Quieres agendar o consultar?</p>
+            <p class="side-desc">Escríbeme contándome qué quieres aprender o qué proyecto estás armando.</p>
+            <a href="mailto:tu-correo@ejemplo.com?subject=Consulta%20Clases%20Unity%20y%20C%23" class="btn btn-primary btn-full">
+              Escribir por correo
+            </a>
+            <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full">
+              Ver trabajos en itch.io
             </a>
           </div>
         </div>
@@ -190,14 +376,82 @@
     </section>
   </main>
 
+  <!-- MODAL PARA VIDEOS DE YOUTUBE -->
+  <div id="videoModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="modalTitle">Vista previa</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Cerrar video">✕</button>
+      </div>
+      <div class="modal-frame" id="modalFrame"></div>
+    </div>
+  </div>
+
   <footer class="site-footer">
     <div class="container footer-row">
-      <span>Diego Espinoza · Programación &amp; Game Design</span>
+      <span>© 2026 Diego Espinoza · Programación de Videojuegos &amp; Game Design</span>
       <div class="footer-links">
+        <a href="#inicio">Subir ↑</a>
         <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a>
         <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    // 1. Resaltado automático de la sección activa en la barra superior al hacer scroll
+    const sections = document.querySelectorAll("main section[id]");
+    const navLinks = document.querySelectorAll(".nav-links a[data-nav]");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navLinks.forEach((link) => {
+              link.classList.toggle("active", link.dataset.nav === entry.target.id);
+            });
+          }
+        });
+      },
+      { rootMargin: "-35% 0px -55% 0px" }
+    );
+
+    sections.forEach((sec) => observer.observe(sec));
+
+    // 2. Modal para reproducir videos de YouTube sin salir del portafolio
+    const modal = document.getElementById("videoModal");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalFrame = document.getElementById("modalFrame");
+
+    document.querySelectorAll(".btn-video").forEach((btn) => {
+      const videoId = btn.dataset.video.trim();
+      if (!videoId) {
+        btn.style.display = "none"; // Se oculta automáticamente si aún no pones ID de YouTube
+        return;
+      }
+
+      btn.addEventListener("click", () => {
+        modalTitle.textContent = btn.dataset.title || "Gameplay";
+        modalFrame.innerHTML = `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0" title="${modalTitle.textContent}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+        modal.classList.add("open");
+        modal.setAttribute("aria-hidden", "false");
+      });
+    });
+
+    function closeModal() {
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+      modalFrame.innerHTML = "";
+    }
+
+    document.querySelectorAll("[data-close-modal]").forEach((el) => {
+      el.addEventListener("click", closeModal);
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+    });
+  </script>
 </body>
 </html>
