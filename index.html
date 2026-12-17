@@ -3,437 +3,739 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diego Espinoza — Programador de Videojuegos &amp; Game Designer</title>
+  <title>Diego Espinoza — Programador &amp; Game Designer</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-row">
+    <div class="container header-inner">
       <a href="#inicio" class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-mark" aria-hidden="true"></span>
         <span>Diego Espinoza</span>
-        <span class="brand-tag">DEV // DESIGN</span>
+        <span class="brand-role">Unity · C#</span>
       </a>
 
-      <nav class="nav-links" aria-label="Navegación rápida">
-        <a href="#inicio" data-nav="inicio">Inicio</a>
-        <a href="#destacados" data-nav="destacados">Proyectos</a>
-        <a href="#sistemas" data-nav="sistemas">Sistemas &amp; Mecánicas</a>
-        <a href="#xr" data-nav="xr">VR &amp; AR</a>
-        <a href="#clases" data-nav="clases">Clases Unity/C#</a>
+      <nav class="section-buttons" aria-label="Secciones del portafolio">
+        <a href="#inicio" class="sec-btn active" data-section="inicio">
+          <span class="sec-num">00</span>
+          <span>Inicio</span>
+        </a>
+        <a href="#destacados" class="sec-btn" data-section="destacados">
+          <span class="sec-num">01</span>
+          <span>Lautaro &amp; Nadir</span>
+        </a>
+        <a href="#mecanicas" class="sec-btn" data-section="mecanicas">
+          <span class="sec-num">02</span>
+          <span>Acción, Co-op &amp; Metroidvania</span>
+        </a>
+        <a href="#xr" class="sec-btn" data-section="xr">
+          <span class="sec-num">03</span>
+          <span>VR &amp; AR</span>
+        </a>
+        <a href="#clases" class="sec-btn" data-section="clases">
+          <span class="sec-num">04</span>
+          <span>Clases Unity / C#</span>
+        </a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- HERO / IDENTIDAD -->
-    <section id="inicio" class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="status-pill">
-            <span class="pulse" aria-hidden="true"></span>
-            Disponible para proyectos, asesorías y clases 1 a 1
-          </div>
-          <h1>
-            Programación de sistemas, <span class="gradient-text">game feel</span> y diseño mecánico.
-          </h1>
-          <p class="hero-copy">
-            Soy <strong>Diego Espinoza</strong>, programador y game designer especializado en <strong>Unity y C#</strong>.
-            Construyo arquitectura jugable desde el prototipo hasta el <em>vertical slice</em>: combate en tiempo real y por turnos,
-            experiencias VR/AR y herramientas para producción.
-          </p>
+    <!-- 00. INICIO / IDENTIDAD -->
+    <section id="inicio" class="section hero">
+      <div class="container vertical-stack">
+        <div class="badge-live">
+          <span class="dot" aria-hidden="true"></span>
+          Programador de Videojuegos &amp; Game Designer
+        </div>
 
-          <div class="stack-row" aria-label="Tecnologías principales">
-            <span>Unity</span>
-            <span>C#</span>
-            <span>Arquitectura de Combate</span>
-            <span>New Input System</span>
-            <span>VR / AR</span>
-            <span>Prototipado Rápido</span>
-          </div>
+        <h1>
+          Sistemas jugables, <span class="accent-grad">combate y diseño mecánico</span> en Unity &amp; C#.
+        </h1>
 
-          <div class="hero-actions">
-            <a href="#destacados" class="btn btn-primary">Explorar portafolio</a>
-            <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              Perfil en itch.io ↗
+        <p class="lead">
+          Soy <strong>Diego Espinoza</strong>. Desarrollo arquitectura de gameplay, prototipos y verticales en
+          <strong>Unity y C#</strong>. Actualmente avanzo en <strong>Lautaro: El primer grito</strong>, documento
+          el RPG por turnos inédito <strong>Nadir</strong> y dicto clases particulares de Unity y C#.
+        </p>
+
+        <div class="chips">
+          <span>Unity</span>
+          <span>C#</span>
+          <span>Combate &amp; Sistemas</span>
+          <span>New Input System</span>
+          <span>VR / AR</span>
+        </div>
+
+        <div class="cta-group">
+          <a href="#destacados" class="btn btn-primary">Ir a proyectos ↓</a>
+          <a href="#clases" class="btn btn-ghost">Clases particulares</a>
+          <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            itch.io ↗
+          </a>
+        </div>
+
+        <div class="quick-nav-box">
+          <p class="quick-nav-title">Navegación rápida por sección</p>
+          <div class="quick-nav-list">
+            <a href="#destacados" class="jump-card">
+              <strong>01 · Lautaro &amp; Nadir</strong>
+              <span>Proyecto actual en desarrollo + RPG por turnos inédito</span>
+            </a>
+            <a href="#mecanicas" class="jump-card">
+              <strong>02 · Ashes of Idunn, Kleur Anima &amp; Donny &amp; Dinna</strong>
+              <span>Acción, plataformas/metroidvania y puzle cooperativo</span>
+            </a>
+            <a href="#xr" class="jump-card">
+              <strong>03 · Rupta &amp; Experiencias VR / AR</strong>
+              <span>Interacción espacial y realidad inmersiva</span>
+            </a>
+            <a href="#clases" class="jump-card">
+              <strong>04 · Clases Particulares de Unity &amp; C#</strong>
+              <span>Sesiones 1 a 1 para programadores, artistas y animadores</span>
             </a>
           </div>
         </div>
+      </div>
+    </section>
 
-        <aside class="profile-card" aria-label="Resumen de enfoque">
-          <div class="profile-card-head">
-            <span class="mono-label">PERFIL TÉCNICO</span>
-            <span class="mono-label">CL / REMOTO</span>
+    <!-- 01. LAUTARO & NADIR -->
+    <section id="destacados" class="section section-alt">
+      <div class="container vertical-stack">
+        <div class="sec-header">
+          <span class="sec-tag">SECCIÓN 01 // PRINCIPAL &amp; RPG POR TURNOS</span>
+          <h2>Lautaro: El primer grito &amp; Nadir</h2>
+          <p>Desliza hacia el lado para ver: imagen principal, 2 GIFs y 3 imágenes extra.</p>
+        </div>
+
+        <!-- LAUTARO -->
+        <article class="game-card">
+          <div class="carousel" data-carousel>
+            <div class="carousel-track">
+              <figure class="slide">
+                <img src="assets/lautaro-portada.jpg" alt="Imagen de Lautaro: El primer grito" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder">
+                  <span class="ph-type">IMAGEN DEL JUEGO</span>
+                  <code>assets/lautaro-portada.jpg</code>
+                </div>
+                <figcaption>1/6 · Imagen del juego</figcaption>
+              </figure>
+
+              <figure class="slide">
+                <img src="assets/lautaro-gif1.gif" alt="Primer GIF de gameplay de Lautaro" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder">
+                  <span class="ph-type">GIF 1</span>
+                  <code>assets/lautaro-gif1.gif</code>
+                </div>
+                <figcaption>2/6 · GIF 1: Mecánica / acción</figcaption>
+              </figure>
+
+              <figure class="slide">
+                <img src="assets/lautaro-gif2.gif" alt="Segundo GIF de gameplay de Lautaro" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder">
+                  <span class="ph-type">GIF 2</span>
+                  <code>assets/lautaro-gif2.gif</code>
+                </div>
+                <figcaption>3/6 · GIF 2: Sistemas / entorno</figcaption>
+              </figure>
+
+              <figure class="slide">
+                <img src="assets/lautaro-img1.jpg" alt="Captura extra 1 de Lautaro" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder">
+                  <span class="ph-type">IMAGEN EXTRA 1</span>
+                  <code>assets/lautaro-img1.jpg</code>
+                </div>
+                <figcaption>4/6 · Captura extra 1</figcaption>
+              </figure>
+
+              <figure class="slide">
+                <img src="assets/lautaro-img2.jpg" alt="Captura extra 2 de Lautaro" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder">
+                  <span class="ph-type">IMAGEN EXTRA 2</span>
+                  <code>assets/lautaro-img2.jpg</code>
+                </div>
+                <figcaption>5/6 · Captura extra 2</figcaption>
+              </figure>
+
+              <figure class="slide">
+                <img src="assets/lautaro-img3.jpg" alt="Captura extra 3 de Lautaro" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder">
+                  <span class="ph-type">IMAGEN EXTRA 3</span>
+                  <code>assets/lautaro-img3.jpg</code>
+                </div>
+                <figcaption>6/6 · Captura extra 3</figcaption>
+              </figure>
+            </div>
+
+            <div class="carousel-controls">
+              <button type="button" class="car-btn prev" aria-label="Anterior">‹</button>
+              <div class="car-dots" aria-hidden="true">
+                <span class="dot-ind active"></span>
+                <span class="dot-ind"></span>
+                <span class="dot-ind"></span>
+                <span class="dot-ind"></span>
+                <span class="dot-ind"></span>
+                <span class="dot-ind"></span>
+              </div>
+              <button type="button" class="car-btn next" aria-label="Siguiente">›</button>
+            </div>
           </div>
-          <ul class="profile-list">
-            <li>
-              <strong>Proyecto principal actual</strong>
-              <span><em>Lautaro: El primer grito</em> — Programación central, integración de audio y flujo de juego.</span>
-            </li>
-            <li>
-              <strong>Arquitectura de sistemas</strong>
-              <span><em>Nadir</em> — Prototipo inédito de RPG por turnos con gestión de estados e iniciativa.</span>
-            </li>
-            <li>
-              <strong>Docencia &amp; Mentorías</strong>
-              <span>Clases personalizadas de C# y Unity orientadas a código limpio y sistemas reales.</span>
-            </li>
-          </ul>
-        </aside>
-      </div>
 
-      <!-- Barra de salto rápido -->
-      <div class="container">
-        <div class="quick-jump" role="navigation" aria-label="Saltar a sección">
-          <span class="quick-jump-label">Ir rápido a:</span>
-          <a href="#destacados">01. Proyecto Actual &amp; RPG</a>
-          <a href="#sistemas">02. Acción, Metroidvania &amp; Puzle</a>
-          <a href="#xr">03. Experiencias VR / AR</a>
-          <a href="#clases">04. Clases Particulares</a>
-        </div>
-      </div>
-    </section>
+          <div class="game-body">
+            <div class="meta-row">
+              <span class="pill pill-accent">En desarrollo</span>
+              <span>Unity · C#</span>
+            </div>
+            <h3>Lautaro: El primer grito</h3>
+            <p class="role-line">Programación de sistemas · Game Design</p>
+            <p class="desc">
+              Proyecto principal en curso enfocado en sistemas jugables centrales, integración de audio,
+              flujo de partida y avance hacia el vertical slice.
+            </p>
+            <div class="card-footer-actions">
+              <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="text-link">
+                Ver en itch.io →
+              </a>
+              <button type="button" class="btn-clip" data-video="" data-title="Lautaro: El primer grito">▶ Video</button>
+            </div>
+          </div>
+        </article>
 
-    <!-- 01. DESTACADOS -->
-    <section id="destacados" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker">01 // NÚCLEO DE PORTAFOLIO</span>
-          <h2>Proyecto Actual &amp; Arquitectura de Sistemas</h2>
-          <p>Desarrollo activo y diseño de reglas profundas con foco en escalabilidad y legibilidad.</p>
-        </div>
+        <!-- NADIR -->
+        <article class="game-card">
+          <div class="carousel" data-carousel>
+            <div class="carousel-track">
+              <figure class="slide">
+                <img src="assets/nadir-portada.jpg" alt="Imagen de Nadir RPG por turnos" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder">
+                  <span class="ph-type">IMAGEN DEL JUEGO</span>
+                  <code>assets/nadir-portada.jpg</code>
+                </div>
+                <figcaption>1/6 · Imagen / UI de Nadir</figcaption>
+              </figure>
 
-        <div class="grid grid-2">
-          <!-- LAUTARO -->
-          <article class="card card-featured">
-            <div class="media-slot">
-              <!-- REEMPLAZA src CON TU GIF O CAPTURA EN LA CARPETA assets/ -->
-              <img src="assets/lautaro.gif" alt="Gameplay de Lautaro: El primer grito" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="media-placeholder">
-                <span>GIF / Captura: assets/lautaro.gif</span>
-                <small>Sube tu archivo a la carpeta assets/ para mostrarlo aquí</small>
-              </div>
-              <span class="media-badge">EN DESARROLLO</span>
+              <figure class="slide">
+                <img src="assets/nadir-gif1.gif" alt="Primer GIF de combate por turnos en Nadir" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder">
+                  <span class="ph-type">GIF 1</span>
+                  <code>assets/nadir-gif1.gif</code>
+                </div>
+                <figcaption>2/6 · GIF 1: Turnos e iniciativa</figcaption>
+              </figure>
+
+              <figure class="slide">
+                <img src="assets/nadir-gif2.gif" alt="Segundo GIF de habilidades y estados en Nadir" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder">
+                  <span class="ph-type">GIF 2</span>
+                  <code>assets/nadir-gif2.gif</code>
+                </div>
+                <figcaption>3/6 · GIF 2: Habilidades y estados</figcaption>
+              </figure>
+
+              <figure class="slide">
+                <img src="assets/nadir-img1.jpg" alt="Captura extra 1 de Nadir" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder">
+                  <span class="ph-type">IMAGEN EXTRA 1</span>
+                  <code>assets/nadir-img1.jpg</code>
+                </div>
+                <figcaption>4/6 · Captura extra 1</figcaption>
+              </figure>
+
+              <figure class="slide">
+                <img src="assets/nadir-img2.jpg" alt="Captura extra 2 de Nadir" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder">
+                  <span class="ph-type">IMAGEN EXTRA 2</span>
+                  <code>assets/nadir-img2.jpg</code>
+                </div>
+                <figcaption>5/6 · Captura extra 2</figcaption>
+              </figure>
+
+              <figure class="slide">
+                <img src="assets/nadir-img3.jpg" alt="Captura extra 3 de Nadir" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder">
+                  <span class="ph-type">IMAGEN EXTRA 3</span>
+                  <code>assets/nadir-img3.jpg</code>
+                </div>
+                <figcaption>6/6 · Captura extra 3</figcaption>
+              </figure>
             </div>
 
-            <div class="card-body">
-              <div class="card-meta">
-                <span>Unity · C# · Vertical Slice</span>
-                <span class="role-tag">Programación &amp; Game Design</span>
+            <div class="carousel-controls">
+              <button type="button" class="car-btn prev" aria-label="Anterior">‹</button>
+              <div class="car-dots" aria-hidden="true">
+                <span class="dot-ind active"></span>
+                <span class="dot-ind"></span>
+                <span class="dot-ind"></span>
+                <span class="dot-ind"></span>
+                <span class="dot-ind"></span>
+                <span class="dot-ind"></span>
               </div>
-              <h3>Lautaro: El primer grito</h3>
-              <p>
-                Proyecto principal en desarrollo. Lidero la programación de los sistemas jugables centrales,
-                integración de audio reactivo, estructura de estados de partida y pulido de interacción hacia el vertical slice.
-              </p>
-              <ul class="tech-points">
-                <li>Arquitectura modular en C# para mecánicas e interacción de mundo.</li>
-                <li>Integración técnica de audio y retroalimentación sensorial.</li>
-              </ul>
-              <div class="card-actions">
-                <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">
-                  Ver ficha en itch.io →
-                </a>
-                <!-- OPCIONAL: cambia data-video por el ID de tu video en YouTube (ej: dQw4w9WgXcQ) -->
-                <button type="button" class="btn-video" data-video="" data-title="Lautaro: El primer grito — Gameplay">
-                  ▶ Ver clip
-                </button>
-              </div>
+              <button type="button" class="car-btn next" aria-label="Siguiente">›</button>
             </div>
-          </article>
+          </div>
 
-          <!-- NADIR -->
-          <article class="card card-featured">
-            <div class="media-slot">
-              <img src="assets/nadir.gif" alt="Combate por turnos en Nadir" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="media-placeholder">
-                <span>GIF / Captura: assets/nadir.gif</span>
-                <small>Ideal para mostrar un turno completo y la UI táctica</small>
-              </div>
-              <span class="media-badge badge-alt">PROTOTIPO INÉDITO</span>
+          <div class="game-body">
+            <div class="meta-row">
+              <span class="pill pill-muted">RPG por turnos inédito</span>
+              <span>Arquitectura de combate</span>
             </div>
-
-            <div class="card-body">
-              <div class="card-meta">
-                <span>RPG por Turnos · Unity / C#</span>
-                <span class="role-tag">Arquitectura de Combate</span>
-              </div>
-              <h3>Nadir</h3>
-              <p>
-                Prototipo de RPG por turnos no publicado comercialmente, creado como sistema completo de combate táctico:
-                cola de turnos, resolución de acciones, estados alterados y claridad en la toma de decisiones.
-              </p>
-              <ul class="tech-points">
-                <li>Máquina de estados de combate, iniciativa y resolución encadenada de efectos.</li>
-                <li>Diseño de interfaz táctica para lectura inmediata de costos, rangos y estados.</li>
-              </ul>
-              <div class="card-actions">
-                <span class="note">Build técnica / demo privada disponible</span>
-                <button type="button" class="btn-video" data-video="" data-title="Nadir — Sistema de Combate por Turnos">
-                  ▶ Ver sistema
-                </button>
-              </div>
+            <h3>Nadir</h3>
+            <p class="role-line">Programación de sistemas · Diseño de combate por turnos</p>
+            <p class="desc">
+              Prototipo de RPG por turnos no publicado comercialmente: máquina de estados de combate,
+              orden de turnos, resolución de acciones, estados alterados y claridad táctica.
+            </p>
+            <div class="card-footer-actions">
+              <span class="muted-note">Prototipo técnico inédito</span>
+              <button type="button" class="btn-clip" data-video="" data-title="Nadir — RPG por turnos">▶ Video</button>
             </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 02. SISTEMAS Y MECÁNICAS -->
-    <section id="sistemas" class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker">02 // GÉNEROS &amp; GAME FEEL</span>
-          <h2>Acción, Metroidvania &amp; Puzle Cooperativo</h2>
-          <p>Exploración de distintos bucles jugables, respuesta de controles y diseño de niveles.</p>
-        </div>
-
-        <div class="grid grid-3">
-          <!-- ASHES OF IDUNN -->
-          <article class="card">
-            <div class="media-slot media-compact">
-              <img src="assets/ashes-of-idunn.gif" alt="Combate en Ashes of Idunn" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="media-placeholder">
-                <span>GIF: assets/ashes-of-idunn.gif</span>
-              </div>
-              <span class="media-badge">ACCIÓN</span>
-            </div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span>Unity · C#</span>
-                <span class="role-tag">Combate &amp; IA</span>
-              </div>
-              <h3>Ashes of Idunn</h3>
-              <p>
-                Combate en tiempo real enfocado en lectura de ataques enemigos, tiempos de respuesta,
-                retroalimentación de impacto y ritmo de encuentros.
-              </p>
-              <div class="card-actions">
-                <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">itch.io →</a>
-                <button type="button" class="btn-video" data-video="" data-title="Ashes of Idunn">▶ Video</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- KLEUR ANIMA -->
-          <article class="card">
-            <div class="media-slot media-compact">
-              <img src="assets/kleur-anima.gif" alt="Gameplay de Kleur Anima" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="media-placeholder">
-                <span>GIF: assets/kleur-anima.gif</span>
-              </div>
-              <span class="media-badge">METROIDVANIA</span>
-            </div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span>Plataformas · Exploración</span>
-                <span class="role-tag">Mecánicas &amp; Nivel</span>
-              </div>
-              <h3>Kleur Anima</h3>
-              <p>
-                Controlador de personaje responsivo, desbloqueo progresivo de habilidades y diseño de
-                recorridos interconectados ligados al entorno y al color.
-              </p>
-              <div class="card-actions">
-                <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">itch.io →</a>
-                <button type="button" class="btn-video" data-video="" data-title="Kleur Anima">▶ Video</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- DONNY & DINNA -->
-          <article class="card">
-            <div class="media-slot media-compact">
-              <img src="assets/donny-dinna.gif" alt="Puzle cooperativo en Donny & Dinna" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="media-placeholder">
-                <span>GIF: assets/donny-dinna.gif</span>
-              </div>
-              <span class="media-badge">PUZLE CO-OP</span>
-            </div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span>Cooperativo · Diseño</span>
-                <span class="role-tag">Sistemas de Puzle</span>
-              </div>
-              <h3>Donny &amp; Dinna</h3>
-              <p>
-                Diseño de puzles basados en cooperación e interdependencia entre dos personajes,
-                con reglas claras y curva de dificultad progresiva.
-              </p>
-              <div class="card-actions">
-                <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">itch.io →</a>
-                <button type="button" class="btn-video" data-video="" data-title="Donny & Dinna">▶ Video</button>
-              </div>
-            </div>
-          </article>
-        </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- 03. VR Y AR -->
-    <section id="xr" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-kicker">03 // REALIDADES INMERSIVAS</span>
-          <h2>Experiencias VR &amp; AR</h2>
-          <p>Interacción espacial, presencia diegética y optimización para dispositivos inmersivos.</p>
+    <!-- 02. ACCIÓN, METROIDVANIA & CO-OP -->
+    <section id="mecanicas" class="section">
+      <div class="container vertical-stack">
+        <div class="sec-header">
+          <span class="sec-tag">SECCIÓN 02 // MECÁNICAS Y DISEÑO</span>
+          <h2>Ashes of Idunn, Kleur Anima &amp; Donny &amp; Dinna</h2>
+          <p>Desliza hacia el lado: imagen principal, 2 GIFs y 3 imágenes extra por juego.</p>
         </div>
 
-        <div class="grid grid-2">
-          <article class="card">
-            <div class="media-slot media-compact">
-              <img src="assets/rupta.gif" alt="Experiencia VR Rupta" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="media-placeholder">
-                <span>GIF / Captura: assets/rupta.gif</span>
-              </div>
-              <span class="media-badge">PC VR</span>
+        <!-- ASHES OF IDUNN -->
+        <article class="game-card">
+          <div class="carousel" data-carousel>
+            <div class="carousel-track">
+              <figure class="slide">
+                <img src="assets/idunn-portada.jpg" alt="Imagen de Ashes of Idunn" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN DEL JUEGO</span><code>assets/idunn-portada.jpg</code></div>
+                <figcaption>1/6 · Imagen del juego</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/idunn-gif1.gif" alt="GIF 1 de Ashes of Idunn" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">GIF 1</span><code>assets/idunn-gif1.gif</code></div>
+                <figcaption>2/6 · GIF 1: Combate</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/idunn-gif2.gif" alt="GIF 2 de Ashes of Idunn" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">GIF 2</span><code>assets/idunn-gif2.gif</code></div>
+                <figcaption>3/6 · GIF 2: Enemigos / impacto</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/idunn-img1.jpg" alt="Imagen extra 1 de Ashes of Idunn" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 1</span><code>assets/idunn-img1.jpg</code></div>
+                <figcaption>4/6 · Imagen extra 1</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/idunn-img2.jpg" alt="Imagen extra 2 de Ashes of Idunn" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 2</span><code>assets/idunn-img2.jpg</code></div>
+                <figcaption>5/6 · Imagen extra 2</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/idunn-img3.jpg" alt="Imagen extra 3 de Ashes of Idunn" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 3</span><code>assets/idunn-img3.jpg</code></div>
+                <figcaption>6/6 · Imagen extra 3</figcaption>
+              </figure>
             </div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span>Realidad Virtual · Unity</span>
-                <span class="role-tag">Programación VR &amp; Atmósfera</span>
+            <div class="carousel-controls">
+              <button type="button" class="car-btn prev" aria-label="Anterior">‹</button>
+              <div class="car-dots" aria-hidden="true">
+                <span class="dot-ind active"></span><span class="dot-ind"></span><span class="dot-ind"></span>
+                <span class="dot-ind"></span><span class="dot-ind"></span><span class="dot-ind"></span>
               </div>
-              <h3>Rupta</h3>
-              <p>
-                Experiencia inmersiva en realidad virtual enfocada en la sensación de presencia,
-                interacción directa en el espacio y confort del usuario.
-              </p>
-              <div class="card-actions">
-                <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">Ver en itch.io →</a>
-                <button type="button" class="btn-video" data-video="" data-title="Rupta — PC VR">▶ Video</button>
-              </div>
+              <button type="button" class="car-btn next" aria-label="Siguiente">›</button>
             </div>
-          </article>
+          </div>
+          <div class="game-body">
+            <div class="meta-row">
+              <span class="pill pill-accent">Acción</span>
+              <span>Unity · C#</span>
+            </div>
+            <h3>Ashes of Idunn</h3>
+            <p class="role-line">Gameplay · Combate y comportamiento</p>
+            <p class="desc">
+              Combate en tiempo real enfocado en lectura de patrones, respuesta de control y sensación de impacto.
+            </p>
+            <div class="card-footer-actions">
+              <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="text-link">Ver en itch.io →</a>
+              <button type="button" class="btn-clip" data-video="" data-title="Ashes of Idunn">▶ Video</button>
+            </div>
+          </div>
+        </article>
 
-          <article class="card">
-            <div class="media-slot media-compact">
-              <img src="assets/vr-ar.gif" alt="Prototipos VR y AR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-              <div class="media-placeholder">
-                <span>GIF / Captura: assets/vr-ar.gif</span>
-              </div>
-              <span class="media-badge">VR &amp; AR</span>
+        <!-- KLEUR ANIMA -->
+        <article class="game-card">
+          <div class="carousel" data-carousel>
+            <div class="carousel-track">
+              <figure class="slide">
+                <img src="assets/kleur-portada.jpg" alt="Imagen de Kleur Anima" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN DEL JUEGO</span><code>assets/kleur-portada.jpg</code></div>
+                <figcaption>1/6 · Imagen del juego</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/kleur-gif1.gif" alt="GIF 1 de Kleur Anima" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">GIF 1</span><code>assets/kleur-gif1.gif</code></div>
+                <figcaption>2/6 · GIF 1: Movimiento y habilidades</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/kleur-gif2.gif" alt="GIF 2 de Kleur Anima" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">GIF 2</span><code>assets/kleur-gif2.gif</code></div>
+                <figcaption>3/6 · GIF 2: Exploración y entorno</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/kleur-img1.jpg" alt="Imagen extra 1 de Kleur Anima" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 1</span><code>assets/kleur-img1.jpg</code></div>
+                <figcaption>4/6 · Imagen extra 1</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/kleur-img2.jpg" alt="Imagen extra 2 de Kleur Anima" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 2</span><code>assets/kleur-img2.jpg</code></div>
+                <figcaption>5/6 · Imagen extra 2</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/kleur-img3.jpg" alt="Imagen extra 3 de Kleur Anima" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 3</span><code>assets/kleur-img3.jpg</code></div>
+                <figcaption>6/6 · Imagen extra 3</figcaption>
+              </figure>
             </div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span>Interacción Espacial · Móvil &amp; Visor</span>
-                <span class="role-tag">Implementación XR</span>
+            <div class="carousel-controls">
+              <button type="button" class="car-btn prev" aria-label="Anterior">‹</button>
+              <div class="car-dots" aria-hidden="true">
+                <span class="dot-ind active"></span><span class="dot-ind"></span><span class="dot-ind"></span>
+                <span class="dot-ind"></span><span class="dot-ind"></span><span class="dot-ind"></span>
               </div>
-              <h3>Experiencias VR y AR</h3>
-              <p>
-                Desarrollo de prototipos y experiencias en realidad virtual y realidad aumentada:
-                interacción física, anclaje espacial y control de rendimiento en tiempo real.
-              </p>
-              <div class="card-actions">
-                <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="card-link">Explorar en itch.io →</a>
-                <button type="button" class="btn-video" data-video="" data-title="Experiencias VR y AR">▶ Video</button>
-              </div>
+              <button type="button" class="car-btn next" aria-label="Siguiente">›</button>
             </div>
-          </article>
+          </div>
+          <div class="game-body">
+            <div class="meta-row">
+              <span class="pill pill-accent">Metroidvania</span>
+              <span>Plataformas</span>
+            </div>
+            <h3>Kleur Anima</h3>
+            <p class="role-line">Programación · Mecánicas y diseño de niveles</p>
+            <p class="desc">
+              Controlador ágil, desbloqueo progresivo y diseño de zonas conectadas vinculadas al color y al entorno.
+            </p>
+            <div class="card-footer-actions">
+              <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="text-link">Ver en itch.io →</a>
+              <button type="button" class="btn-clip" data-video="" data-title="Kleur Anima">▶ Video</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- DONNY & DINNA -->
+        <article class="game-card">
+          <div class="carousel" data-carousel>
+            <div class="carousel-track">
+              <figure class="slide">
+                <img src="assets/donny-portada.jpg" alt="Imagen de Donny & Dinna" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN DEL JUEGO</span><code>assets/donny-portada.jpg</code></div>
+                <figcaption>1/6 · Imagen del juego</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/donny-gif1.gif" alt="GIF 1 de Donny & Dinna" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">GIF 1</span><code>assets/donny-gif1.gif</code></div>
+                <figcaption>2/6 · GIF 1: Mecánica cooperativa</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/donny-gif2.gif" alt="GIF 2 de Donny & Dinna" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">GIF 2</span><code>assets/donny-gif2.gif</code></div>
+                <figcaption>3/6 · GIF 2: Resolución de puzle</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/donny-img1.jpg" alt="Imagen extra 1 de Donny & Dinna" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 1</span><code>assets/donny-img1.jpg</code></div>
+                <figcaption>4/6 · Imagen extra 1</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/donny-img2.jpg" alt="Imagen extra 2 de Donny & Dinna" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 2</span><code>assets/donny-img2.jpg</code></div>
+                <figcaption>5/6 · Imagen extra 2</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/donny-img3.jpg" alt="Imagen extra 3 de Donny & Dinna" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 3</span><code>assets/donny-img3.jpg</code></div>
+                <figcaption>6/6 · Imagen extra 3</figcaption>
+              </figure>
+            </div>
+            <div class="carousel-controls">
+              <button type="button" class="car-btn prev" aria-label="Anterior">‹</button>
+              <div class="car-dots" aria-hidden="true">
+                <span class="dot-ind active"></span><span class="dot-ind"></span><span class="dot-ind"></span>
+                <span class="dot-ind"></span><span class="dot-ind"></span><span class="dot-ind"></span>
+              </div>
+              <button type="button" class="car-btn next" aria-label="Siguiente">›</button>
+            </div>
+          </div>
+          <div class="game-body">
+            <div class="meta-row">
+              <span class="pill pill-accent">Puzle Cooperativo</span>
+              <span>Diseño de sistemas</span>
+            </div>
+            <h3>Donny &amp; Dinna</h3>
+            <p class="role-line">Game Design · Sistemas cooperativos</p>
+            <p class="desc">
+              Puzles cooperativos centrados en la coordinación entre dos personajes, reglas claras y progresión de retos.
+            </p>
+            <div class="card-footer-actions">
+              <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="text-link">Ver en itch.io →</a>
+              <button type="button" class="btn-clip" data-video="" data-title="Donny & Dinna">▶ Video</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03. VR & AR -->
+    <section id="xr" class="section section-alt">
+      <div class="container vertical-stack">
+        <div class="sec-header">
+          <span class="sec-tag">SECCIÓN 03 // INMERSIÓN</span>
+          <h2>Rupta &amp; Experiencias VR / AR</h2>
+          <p>Desliza hacia el lado: imagen principal, 2 GIFs y 3 imágenes extra por bloque.</p>
         </div>
+
+        <!-- RUPTA -->
+        <article class="game-card">
+          <div class="carousel" data-carousel>
+            <div class="carousel-track">
+              <figure class="slide">
+                <img src="assets/rupta-portada.jpg" alt="Imagen de Rupta VR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN DEL JUEGO</span><code>assets/rupta-portada.jpg</code></div>
+                <figcaption>1/6 · Imagen de Rupta</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/rupta-gif1.gif" alt="GIF 1 de Rupta VR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">GIF 1</span><code>assets/rupta-gif1.gif</code></div>
+                <figcaption>2/6 · GIF 1: Entorno VR</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/rupta-gif2.gif" alt="GIF 2 de Rupta VR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">GIF 2</span><code>assets/rupta-gif2.gif</code></div>
+                <figcaption>3/6 · GIF 2: Interacción VR</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/rupta-img1.jpg" alt="Imagen extra 1 de Rupta VR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 1</span><code>assets/rupta-img1.jpg</code></div>
+                <figcaption>4/6 · Imagen extra 1</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/rupta-img2.jpg" alt="Imagen extra 2 de Rupta VR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 2</span><code>assets/rupta-img2.jpg</code></div>
+                <figcaption>5/6 · Imagen extra 2</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/rupta-img3.jpg" alt="Imagen extra 3 de Rupta VR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 3</span><code>assets/rupta-img3.jpg</code></div>
+                <figcaption>6/6 · Imagen extra 3</figcaption>
+              </figure>
+            </div>
+            <div class="carousel-controls">
+              <button type="button" class="car-btn prev" aria-label="Anterior">‹</button>
+              <div class="car-dots" aria-hidden="true">
+                <span class="dot-ind active"></span><span class="dot-ind"></span><span class="dot-ind"></span>
+                <span class="dot-ind"></span><span class="dot-ind"></span><span class="dot-ind"></span>
+              </div>
+              <button type="button" class="car-btn next" aria-label="Siguiente">›</button>
+            </div>
+          </div>
+          <div class="game-body">
+            <div class="meta-row">
+              <span class="pill pill-accent">PC VR</span>
+              <span>Experiencia inmersiva</span>
+            </div>
+            <h3>Rupta</h3>
+            <p class="role-line">Programación VR · Diseño de experiencia</p>
+            <p class="desc">
+              Experiencia en realidad virtual centrada en la atmósfera, presencia espacial e interacción en el entorno.
+            </p>
+            <div class="card-footer-actions">
+              <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="text-link">Ver en itch.io →</a>
+              <button type="button" class="btn-clip" data-video="" data-title="Rupta VR">▶ Video</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- EXPERIENCIAS VR Y AR -->
+        <article class="game-card">
+          <div class="carousel" data-carousel>
+            <div class="carousel-track">
+              <figure class="slide">
+                <img src="assets/xrar-portada.jpg" alt="Imagen de Experiencias VR y AR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN VR / AR</span><code>assets/xrar-portada.jpg</code></div>
+                <figcaption>1/6 · Imagen VR / AR</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/xrar-gif1.gif" alt="GIF 1 VR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">GIF 1</span><code>assets/xrar-gif1.gif</code></div>
+                <figcaption>2/6 · GIF 1: Interacción VR</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/xrar-gif2.gif" alt="GIF 2 AR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">GIF 2</span><code>assets/xrar-gif2.gif</code></div>
+                <figcaption>3/6 · GIF 2: Experiencia AR</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/xrar-img1.jpg" alt="Imagen extra 1 VR / AR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 1</span><code>assets/xrar-img1.jpg</code></div>
+                <figcaption>4/6 · Imagen extra 1</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/xrar-img2.jpg" alt="Imagen extra 2 VR / AR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 2</span><code>assets/xrar-img2.jpg</code></div>
+                <figcaption>5/6 · Imagen extra 2</figcaption>
+              </figure>
+              <figure class="slide">
+                <img src="assets/xrar-img3.jpg" alt="Imagen extra 3 VR / AR" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="placeholder"><span class="ph-type">IMAGEN EXTRA 3</span><code>assets/xrar-img3.jpg</code></div>
+                <figcaption>6/6 · Imagen extra 3</figcaption>
+              </figure>
+            </div>
+            <div class="carousel-controls">
+              <button type="button" class="car-btn prev" aria-label="Anterior">‹</button>
+              <div class="car-dots" aria-hidden="true">
+                <span class="dot-ind active"></span><span class="dot-ind"></span><span class="dot-ind"></span>
+                <span class="dot-ind"></span><span class="dot-ind"></span><span class="dot-ind"></span>
+              </div>
+              <button type="button" class="car-btn next" aria-label="Siguiente">›</button>
+            </div>
+          </div>
+          <div class="game-body">
+            <div class="meta-row">
+              <span class="pill pill-accent">VR &amp; AR</span>
+              <span>Unity</span>
+            </div>
+            <h3>Experiencias VR y AR</h3>
+            <p class="role-line">Interacción espacial · Implementación en Unity</p>
+            <p class="desc">
+              Prototipos y experiencias en realidad virtual y realidad aumentada con foco en interacción y rendimiento.
+            </p>
+            <div class="card-footer-actions">
+              <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="text-link">Ver en itch.io →</a>
+              <button type="button" class="btn-clip" data-video="" data-title="Experiencias VR y AR">▶ Video</button>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- 04. CLASES PARTICULARES -->
-    <section id="clases" class="section section-alt">
-      <div class="container">
-        <div class="tutoring-card">
-          <div class="tutoring-main">
-            <span class="section-kicker">04 // MENTORÍAS 1 A 1</span>
-            <h2>Clases Particulares de Unity y C#</h2>
-            <p>
-              Acompañamiento personalizado adaptado a tu ritmo y perfil: tanto si vienes desde programación
-              y quieres estructurar sistemas sólidos, como si vienes del área de <strong>arte o animación</strong>
-              y buscas dar vida e interactividad a tus propios proyectos en Unity.
-            </p>
-            <div class="syllabus-grid">
-              <div>
-                <strong>Fundamentos &amp; C#</strong>
-                <span>Variables, eventos, arquitectura limpia y comunicación entre scripts.</span>
-              </div>
-              <div>
-                <strong>Sistemas en Unity</strong>
-                <span>New Input System, físicas, UI, máquinas de estado y prototipado rápido.</span>
-              </div>
-              <div>
-                <strong>Revisión de Proyecto</strong>
-                <span>Depuración, orden de escena y desbloqueo de mecánicas específicas.</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="tutoring-side">
-            <p class="side-title">¿Quieres agendar o consultar?</p>
-            <p class="side-desc">Escríbeme contándome qué quieres aprender o qué proyecto estás armando.</p>
-            <a href="mailto:tu-correo@ejemplo.com?subject=Consulta%20Clases%20Unity%20y%20C%23" class="btn btn-primary btn-full">
-              Escribir por correo
-            </a>
-            <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-full">
-              Ver trabajos en itch.io
-            </a>
-          </div>
+    <section id="clases" class="section">
+      <div class="container vertical-stack">
+        <div class="sec-header">
+          <span class="sec-tag">SECCIÓN 04 // DOCENCIA</span>
+          <h2>Clases Particulares de Unity y C#</h2>
+          <p>Sesiones 1 a 1 adaptadas a tu nivel y a lo que estés construyendo.</p>
         </div>
+
+        <article class="tutor-box">
+          <p class="desc">
+            Enseño fundamentos de <strong>C#</strong>, arquitectura de scripts en <strong>Unity</strong>,
+            <strong>New Input System</strong> y resolución de problemas prácticos, tanto si buscas programar
+            sistemas desde cero como si vienes del arte o la animación y quieres llevar tus escenas a Unity.
+          </p>
+
+          <ul class="tutor-list">
+            <li><strong>C# aplicado a juegos:</strong> lógica, eventos, estructura limpia y depuración.</li>
+            <li><strong>Unity &amp; Input System:</strong> controles, físicas, estados y prototipado rápido.</li>
+            <li><strong>Acompañamiento real:</strong> avance sobre tus propios prototipos o tareas.</li>
+          </ul>
+
+          <div class="cta-group">
+            <a href="mailto:tu-correo@ejemplo.com?subject=Clases%20particulares%20Unity%20y%20C%23" class="btn btn-primary">
+              Consultar por clases
+            </a>
+            <a href="#inicio" class="btn btn-ghost">Volver arriba ↑</a>
+          </div>
+        </article>
       </div>
     </section>
   </main>
 
-  <!-- MODAL PARA VIDEOS DE YOUTUBE -->
-  <div id="videoModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
-    <div class="modal-backdrop" data-close-modal></div>
-    <div class="modal-dialog">
-      <div class="modal-head">
-        <h3 id="modalTitle">Vista previa</h3>
-        <button type="button" class="modal-close" data-close-modal aria-label="Cerrar video">✕</button>
+  <!-- MODAL DE VIDEO OPCIONAL -->
+  <div id="videoModal" class="modal" aria-hidden="true">
+    <div class="modal-bg" data-close></div>
+    <div class="modal-box">
+      <div class="modal-top">
+        <strong id="modalTitle">Video</strong>
+        <button type="button" class="modal-x" data-close aria-label="Cerrar">✕</button>
       </div>
-      <div class="modal-frame" id="modalFrame"></div>
+      <div class="modal-video" id="modalVideo"></div>
     </div>
   </div>
 
   <footer class="site-footer">
-    <div class="container footer-row">
-      <span>© 2026 Diego Espinoza · Programación de Videojuegos &amp; Game Design</span>
-      <div class="footer-links">
-        <a href="#inicio">Subir ↑</a>
-        <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a>
-        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
+    <div class="container footer-inner">
+      <span>Diego Espinoza · Programador &amp; Game Designer</span>
+      <a href="https://diego-espinoza.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a>
     </div>
   </footer>
 
   <script>
-    // 1. Resaltado automático de la sección activa en la barra superior al hacer scroll
-    const sections = document.querySelectorAll("main section[id]");
-    const navLinks = document.querySelectorAll(".nav-links a[data-nav]");
+    document.querySelectorAll("[data-carousel]").forEach((carousel) => {
+      const track = carousel.querySelector(".carousel-track");
+      const slides = carousel.querySelectorAll(".slide");
+      const dots = carousel.querySelectorAll(".dot-ind");
+      const prevBtn = carousel.querySelector(".prev");
+      const nextBtn = carousel.querySelector(".next");
 
-    const observer = new IntersectionObserver(
+      let index = 0;
+
+      function goTo(i) {
+        index = Math.max(0, Math.min(i, slides.length - 1));
+        track.scrollTo({ left: index * track.clientWidth, behavior: "smooth" });
+        dots.forEach((d, idx) => d.classList.toggle("active", idx === index));
+      }
+
+      prevBtn?.addEventListener("click", () => goTo(index - 1));
+      nextBtn?.addEventListener("click", () => goTo(index + 1));
+
+      track.addEventListener("scroll", () => {
+        const current = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+        if (current !== index && current >= 0 && current < slides.length) {
+          index = current;
+          dots.forEach((d, idx) => d.classList.toggle("active", idx === index));
+        }
+      }, { passive: true });
+
+      window.addEventListener("resize", () => {
+        track.scrollLeft = index * track.clientWidth;
+      });
+    });
+
+    const secButtons = document.querySelectorAll(".sec-btn[data-section]");
+    const sections = document.querySelectorAll("main section[id]");
+
+    const secObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            navLinks.forEach((link) => {
-              link.classList.toggle("active", link.dataset.nav === entry.target.id);
+            secButtons.forEach((btn) => {
+              btn.classList.toggle("active", btn.dataset.section === entry.target.id);
             });
           }
         });
       },
-      { rootMargin: "-35% 0px -55% 0px" }
+      { rootMargin: "-30% 0px -60% 0px" }
     );
 
-    sections.forEach((sec) => observer.observe(sec));
+    sections.forEach((s) => secObserver.observe(s));
 
-    // 2. Modal para reproducir videos de YouTube sin salir del portafolio
     const modal = document.getElementById("videoModal");
     const modalTitle = document.getElementById("modalTitle");
-    const modalFrame = document.getElementById("modalFrame");
+    const modalVideo = document.getElementById("modalVideo");
 
-    document.querySelectorAll(".btn-video").forEach((btn) => {
-      const videoId = btn.dataset.video.trim();
-      if (!videoId) {
-        btn.style.display = "none"; // Se oculta automáticamente si aún no pones ID de YouTube
+    document.querySelectorAll(".btn-clip").forEach((btn) => {
+      const vid = btn.dataset.video.trim();
+      if (!vid) {
+        btn.style.display = "none";
         return;
       }
-
       btn.addEventListener("click", () => {
         modalTitle.textContent = btn.dataset.title || "Gameplay";
-        modalFrame.innerHTML = `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0" title="${modalTitle.textContent}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+        modalVideo.innerHTML = `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(vid)}?autoplay=1&rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
         modal.classList.add("open");
         modal.setAttribute("aria-hidden", "false");
       });
@@ -442,13 +744,10 @@
     function closeModal() {
       modal.classList.remove("open");
       modal.setAttribute("aria-hidden", "true");
-      modalFrame.innerHTML = "";
+      modalVideo.innerHTML = "";
     }
 
-    document.querySelectorAll("[data-close-modal]").forEach((el) => {
-      el.addEventListener("click", closeModal);
-    });
-
+    document.querySelectorAll("[data-close]").forEach((el) => el.addEventListener("click", closeModal));
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
     });
